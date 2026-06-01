@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indu's German Learning Book</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="desk">
+    <div class="scene-note">A soft pastel dreamy cloud-book lesson spread — lesson on the left page, audio and revision on the right page.</div>
+    <section class="book-scene">
+      <div class="desk-object pencil"></div>
+      <div class="desk-object clip"></div>
+      <div class="desk-object sticky"></div>
+      <div class="book-shadow"></div>
+
+      <article class="book">
+        <div class="bookmark b1"></div>
+        <div class="bookmark b2"></div>
+
+        <div class="page-stack left"></div>
+        <div class="page-stack right"></div>
+
+        <div class="page-block">
+          <section class="page left-page">
+            <div class="paper-noise"></div>
+            <div class="page-inner" id="leftPage"></div>
+          </section>
+
+          <div class="spine-wrap"><div class="spine"></div></div>
+
+          <section class="page right-page">
+            <div class="paper-noise"></div>
+            <div class="tab-rail">
+              <div class="side-tab">Daily life</div>
+              <div class="side-tab">University</div>
+              <div class="side-tab">Work / job</div>
+            </div>
+            <div class="page-inner right-layout" id="rightPage"></div>
+          </section>
+        </div>
+
+        <div class="book-footer">
+          <div class="legend">Soft pastel dreamy cloud-book • one day = one full two-page spread</div>
+          <div class="page-num" id="footerPage">1 — 2</div>
+          <div class="nav-set">
+            <button class="nav-btn" id="prevBtn">← Previous spread</button>
+            <button class="nav-btn" id="nextBtn">Next spread →</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </div>
+  <script src="./config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
